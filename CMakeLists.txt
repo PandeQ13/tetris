@@ -13,7 +13,13 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(raylib)
 
-add_executable(tetris main.c)
+add_executable(tetris
+    src/main.c
+    # Dodaj kolejne pliki .c po ich utworzeniu, np.:
+    # src/ui.c
+    # src/game.c
+)
+target_include_directories(tetris PRIVATE src)
 target_link_libraries(tetris PRIVATE raylib)
 
 if(UNIX AND NOT APPLE)
