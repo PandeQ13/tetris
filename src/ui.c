@@ -1,6 +1,6 @@
 #include "ui.h"
 // #include "game.h"
-#include "raylib.h"
+#include <raylib.h>
 #include <string.h>
 
 #define CELL_SIZE 32

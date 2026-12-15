@@ -1,4 +1,4 @@
-#include "raylib.h"
+#include <raylib.h>
 
 int main(void) {
     InitWindow(600, 700, "Tetris C - Test");
